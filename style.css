@@ -25,7 +25,12 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
 
 /* ---------- Hero ---------- */
 .hero {
-  background: linear-gradient(160deg, var(--red) 0%, var(--red-dark) 100%);
+  /* Porch photo under a deep-red tint so the white text stays readable.
+     Lower the 0.58 / 0.78 numbers to show more of the photo, raise them to show less. */
+  background:
+    linear-gradient(160deg, rgba(122, 31, 43, 0.58) 0%, rgba(90, 21, 32, 0.78) 100%),
+    url("images/porch.jpg") center 35% / cover no-repeat,
+    var(--red-dark);
   color: #fff;
   text-align: center;
   padding: 90px 0 80px;
