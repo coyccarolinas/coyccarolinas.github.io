@@ -38,6 +38,13 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
   font-size: 0.85rem;
   font-weight: 600;
 }
+.invite {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  opacity: 0.92;
+}
 .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 18px; }
 .meta { font-size: 1.1rem; margin: 0 0 32px; opacity: 0.95; }
 .meta .dot { margin: 0 8px; color: var(--gold); }
@@ -105,26 +112,12 @@ section h2 {
 
 /* Register */
 #register { text-align: center; }
-.steps {
-  text-align: left;
-  max-width: 440px;
-  margin: 0 auto 32px;
-  padding-left: 22px;
-}
-.steps li { margin-bottom: 8px; }
+.reg-note { max-width: 480px; margin: 0 auto 32px; color: var(--muted); }
 #register .btn { background: var(--red); color: #fff; }
 
 .price { font-size: 1.1rem; margin: 0 0 24px; }
 .price strong { color: var(--red); font-size: 1.5rem; }
 
-.payment { max-width: 320px; margin: 0 auto 36px; }
-.payment img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
-}
 
 footer {
   background: var(--red-dark);
