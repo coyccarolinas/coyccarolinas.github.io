@@ -114,6 +114,18 @@ section h2 {
 .steps li { margin-bottom: 8px; }
 #register .btn { background: var(--red); color: #fff; }
 
+.price { font-size: 1.1rem; margin: 0 0 24px; }
+.price strong { color: var(--red); font-size: 1.5rem; }
+
+.payment { max-width: 320px; margin: 0 auto 36px; }
+.payment img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
 footer {
   background: var(--red-dark);
   color: rgba(255, 255, 255, 0.8);
