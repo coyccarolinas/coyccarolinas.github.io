@@ -85,6 +85,72 @@ section h2 {
   color: var(--red);
 }
 
+/* ---------- Scroll zoom photo ----------
+   script.js sets --frame (1 = framed card, 0 = full screen), --zoom (image scale),
+   --shade (dark gradient) and --verse (verse text) as you scroll through the section.
+   The defaults below are the finished look, used if JavaScript is off. */
+.zoom {
+  --frame: 0; --zoom: 1.15; --shade: 1; --verse: 1;
+  padding: 0;
+  height: 260vh;
+  position: relative;
+}
+.zoom-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.zoom-frame {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(calc(var(--frame) * 12vh) calc(var(--frame) * 8vw) round calc(var(--frame) * 24px));
+}
+.zoom-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 60%;
+  transform: scale(var(--zoom));
+  transform-origin: 50% 62%; /* toward the cross and the mountains */
+  will-change: transform;
+}
+.zoom-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(25, 10, 14, 0.75) 0%, rgba(25, 10, 14, 0) 60%);
+  opacity: var(--shade);
+}
+.zoom-verse {
+  position: relative;
+  margin: 0 20px 14vh;
+  color: #fff;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: clamp(1.4rem, 5vw, 3.2rem);
+  line-height: 1.25;
+  text-wrap: balance;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+  opacity: var(--verse);
+  transform: translateY(calc((1 - var(--verse)) * 28px));
+}
+.zoom-verse span {
+  display: block;
+  margin-top: 12px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-style: normal;
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
 /* Speakers */
 .speakers {
   display: grid;
@@ -164,4 +230,7 @@ footer {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
   .btn:hover, .details a:hover::after { transform: none; }
+  /* The photo becomes a plain still image with the verse on it */
+  .zoom { height: auto; }
+  .zoom-stage { position: relative; height: 80vh; }
 }
