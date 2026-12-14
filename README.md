@@ -1,4 +1,4 @@
-# Coptic Orthodox Youth Carolinas Conference — website
+# Coptic Orthodox Youth Carolinas Convention — website
 
 College retreat, April 9–11, 2027, Christmount Retreat Center.
 
